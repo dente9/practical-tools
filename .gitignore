@@ -1,0 +1,6 @@
+RSCD dataset-1million/
+test_output/
+TEST/
+test_output1/
+**/__pycache__
+resource
